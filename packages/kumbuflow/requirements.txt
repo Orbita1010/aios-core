@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+pydantic-settings
+email-validator
+passlib[bcrypt]
+PyJWT
+slowapi
+pytest
+httpx
+Jinja2
